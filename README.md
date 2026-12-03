@@ -57,3 +57,6 @@ Open the Vite URL (normally `http://localhost:5173`). Optional: create `frontend
 - `GET /api/stores`, `POST /api/stores/:id/rating`, `GET /api/stores/owner/summary`
 
 All protected endpoints require `Authorization: Bearer <token>`.
+
+# shopRatingSystem
+
